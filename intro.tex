@@ -22,12 +22,14 @@ between 225 and \SI{250}{K}.\cite{schueller2018crystal} The compounds also diffe
 tilt: in the same sense in \CsSnI{} and \FASnI{}, in alternating senses in
 \MASnI{}.\cite{Chung2012JACS, Kahmann2020ACSEL, stoumpos2013semiconducting}
 
-Manufacturing adds a further variable. The film is coated from solution, crystallised by a thermal anneal and cooled
-to room temperature while bonded to its substrate.\cite{StrainReview, yang2022strain} The perovskite contracts several
+Manufacturing adds a further variable. Most perovskite films are spin-coated from a precursor solution; an antisolvent
+dripped during spinning induces nucleation, and a short anneal, for tin iodides at about \SI{100}{\celsius} for 15 to
+\SI{30}{min}, completes the crystallisation, after which the film cools to room temperature while bonded to its
+substrate.\cite{Jeon2014NatMater, Hao2015JACS, Liao2017JACS, pitaro2022tin, StrainReview} The perovskite contracts several
 times more than glass or indium tin oxide on cooling,\cite{Steele2019Science} so the substrate leaves it under an
 in-plane tension of tens of MPa, up to about \SI{150}{MPa} after an anneal at \SI{160}{\celsius}, and strains of about
-\SI{0.5}{\percent}.\cite{Rolston2018AEM, Zhao2017SciAdv, ref_processing_temp} Tensile films degrade faster than
-compressed ones, and the activation energy of their ion migration falls with tension.\cite{Zhao2017SciAdv,
+\SI{0.5}{\percent}.\cite{Rolston2018AEM, Zhao2017SciAdv, ref_processing_temp} The elevated temperature and the oxidation of Sn(II) also leave missing ions, which tin perovskites form
+readily.\cite{Chung2012JACS, pitaro2022tin, ref_sn_instability} Tensile films degrade faster than compressed ones, and the activation energy of their ion migration falls with tension.\cite{Zhao2017SciAdv,
 ref_processing_temp} A film that crosses a phase transition while clamped cannot take up the spontaneous strain of the
 transition, so the process may also change the structure in which the film ends.
 
@@ -39,8 +41,9 @@ process line that predicts these outcomes from the process parameters, so that c
 ranked before they are tried. This white paper takes the first step for the three tin iodides, with molecular
 dynamics driven by UrsaMLFF, our machine-learned force field, and follows a film from the crystal to the device. We
 test that the simulations reproduce the measured tilts and their temperature dependence (Section~\ref{sec:wp-tilts}) and
-identify what sets the tilt pattern (Section~\ref{sec:wp-sense}). We then take a film through an idealised anneal and
-cooling on a substrate (Section~\ref{sec:wp-process}) and determine what the resulting strain does to its band gap
-(Section~\ref{sec:wp-gap}), to iodide migration (Section~\ref{sec:wp-hop}) and to the stability of black \CsSnI{}
-(Section~\ref{sec:wp-yb}). The Discussion translates the results into guidance for experiment and manufacturing, proposes
+identify what sets the tilt pattern (Section~\ref{sec:wp-sense}). We then take a film through an idealised anneal and cooling on a substrate (Section~\ref{sec:wp-process}) and determine
+what the resulting strain and missing ions do to its band gap (Section~\ref{sec:wp-gap}), to iodide migration
+(Section~\ref{sec:wp-hop}), to the tin framework (Section~\ref{sec:wp-framework}) and to the start of the yellow phase in
+\CsSnI{} (Section~\ref{sec:wp-yb}). Every condition was simulated several times, and we report the mean with its
+spread. The Discussion translates the results into guidance for experiment and manufacturing, proposes
 measurements that test them and states what the model leaves out.
