@@ -5,8 +5,7 @@
 The results trace one chain from process to device. The cation fixes the tilt pattern; the anneal and the substrate
 leave the film under 0.2 to \SI{0.4}{\percent} in-plane tension, within the range measured in films, without changing
 that pattern; this tension leaves the band gap essentially unchanged, but turns iodide migration towards the contacts
-and, in FA crystals, loosens the tin framework around missing ions; and in \CsSnI{} the kind of missing ions, not the
-strain, decides where the yellow phase starts. Five points follow for experiment and manufacturing.
+and, in FA crystals, disorders the tin framework around missing ions at \SI{1}{\percent} tension, with about twice as many displaced tin atoms as in MA crystals. Four points follow for experiment and manufacturing.
 
 \paragraph{Band gap.} In FA and MA tin iodide films the residual strain of processing shifts the gap by 8 to \SI{15}{meV},
 less than its thermal fluctuation at the operating temperature. Substrate and anneal therefore do not noticeably shift the
@@ -15,21 +14,15 @@ carrier concentration.
 
 \paragraph{Direction of ion migration.} In \CsSnI{} tension turns iodide migration towards the film normal without
 speeding up migration within the plane. Iodide that moves along the normal reaches the transport layers and electrodes,
-where it accumulates and reacts. The residual strain of processing raises this flux by about \SI{10}{\percent}, the
-equivalent of operating a few degrees hotter; bending from \SI{1}{\percent} compression to \SI{1}{\percent} tension
-roughly doubles it, which matters for flexible devices. Where the vertical flux limits the lifetime, a lower residual
+where it accumulates and reacts. The residual strain of processing raises this flux by about \SI{10}{\percent}, the equivalent of operating a few
+degrees hotter. Where the vertical flux limits the lifetime, a lower residual
 tension helps: a cooler anneal, a substrate or transport layer whose thermal expansion is closer to that of the film, or a
 transport layer deposited hot so that it compresses the film on cooling, as demonstrated for
 CsPbI$_2$Br.\cite{ref_processing_temp}
 
-\paragraph{FA against MA films.} Around missing ions, the tin framework of FA crystals gives way more readily: each tin
-atom needs 80 to \SI{90}{meV} less to leave its octahedron, and under tension the framework disorders about twice as fast
-as in MA crystals. FA-rich tin films therefore call for tighter control of missing ions, through stoichiometry and the
+\paragraph{FA against MA films.} Around missing ions, the tin framework of FA crystals gives way more readily: without strain each tin atom needs 80 to \SI{90}{meV} less to leave its octahedron (uncertainty about \SI{50}{meV}), and at
+\SI{1}{\percent} tension and \SI{500}{K} the framework carries about twice as many displaced tin atoms as in MA crystals. FA-rich tin films therefore call for tighter control of missing ions, through stoichiometry and the
 suppression of tin oxidation, and for lower residual stress than MA films.
-
-\paragraph{Keeping \CsSnI{} black.} Regions that have lost CsI let the edge-sharing of the yellow phase form within nanoseconds, and \SI{1}{\percent} tension does not prevent it. The
-black phase is therefore best protected by limiting the loss of CsI during the anneal, for example through slightly
-Cs-rich precursors or a lower anneal temperature, rather than by engineering strain.
 
 \paragraph{Choice of cation.} A cation with hydrogen-bonding groups at both ends (FA) selects in-phase tilting, one
 anchored at a single end (MA) antiphase tilting: a criterion for anticipating the tilt pattern of new cations and
@@ -38,16 +31,13 @@ mixtures.
 \paragraph{Measurements that would test the predictions.}
 \begin{enumerate}[leftmargin=14pt, itemsep=1pt, topsep=2pt]
   \item Ion conduction in \CsSnI{} films, measured across the film (sandwich electrodes) and along it (interdigitated
-    electrodes) on substrates that leave different residual stress or under controlled bending, should grow more
+    electrodes) on substrates that leave different residual stress or under an applied in-plane strain, should grow more
     anisotropic under tension, the ratio across to along the film about doubling between \SI{1}{\percent}
     compression and \SI{1}{\percent} tension.
   \item The band gap of MA and FA films, from photoluminescence or absorption, should not follow their residual
     stress, measured by X-ray diffraction, by more than about \SI{15}{meV} over the range left by processing.
   \item FA and MA tin films aged side by side under the same controlled tension should differ: the FA films should
-    lose framework order around defects faster, for example as tin--tin contacts below \SI{5}{\angstrom} in X-ray
-    total scattering; the MA films should not.
-  \item \CsSnI{} films made deliberately deficient in CsI should turn yellow sooner than films deficient in SnI$_2$ or
-    stoichiometric films kept under the same conditions.
+    lose framework order around defects faster, for example as tin--tin contacts below \SI{5}{\angstrom} in X-ray total scattering; the MA films should do so less.
 \end{enumerate}
 
 \paragraph{Idealisations.} The simulations describe an idealised film. Each cell is a periodic single crystal a few to
@@ -55,15 +45,14 @@ about ten nanometres across, without grains, grain boundaries, free surfaces or 
 although these relieve strain, nucleate tilt domains and offer fast paths for ions. Deposition is not simulated: the
 substrate enters only through a fixed in-plane stress or a rigid in-plane cell, and the missing ions are placed in the
 crystal by hand. A real substrate also contracts, and the bond to the film relaxes over hours, so the rigid case is an
-upper bound of the residual strain. The films are cooled many orders of magnitude faster than in processing, the
-framework tests run at elevated temperature to accelerate slow changes, and the conversion of black to yellow \CsSnI{} is
-followed only at its onset. The chemistry is restricted to the perovskite and its missing ions: oxygen, moisture, the
+upper bound of the residual strain. The films are cooled many orders of magnitude faster than in processing, and the
+framework tests run at elevated temperature to accelerate slow changes. The chemistry is restricted to the perovskite and its missing ions: oxygen, moisture, the
 oxidation of Sn(II) to Sn(IV), light and excess charge carriers, which drive the degradation of tin films in
 practice,\cite{ref_sn_instability} are not included.
 
 \paragraph{Extensions and vision.} These idealisations can be removed step by step. Adding oxygen and nitrogen will
 compare processing and operation in air with inert nitrogen atmospheres and give access to the first steps of Sn(II)
-oxidation. Polycrystalline cells of tens of thousands of atoms, which already form tilt domains, will show how boundaries
+oxidation. Single-crystal cells of tens of thousands of atoms already form tilt domains; polycrystalline ones will show how boundaries
 relieve the residual strain, pin the tilt variant that forms on cooling and channel iodide migration. An explicit
 substrate and transport layer will add the real interface and its mismatch of thermal expansion. With these extensions
 the same framework can rank process windows (anneal temperature, cooling rate, substrate, transport layer and

@@ -17,10 +17,9 @@ structure, band gap and stability, and so prioritise experiments instead of tria
 substrate. On cooling the substrate leaves them under tension, tens to \SI{150}{MPa} in lead halide films, and the
 process leaves missing ions; both are hard to separate in experiment.
 
-\textbf{The short answer.} Processing strain barely changes the band gap. It steers iodide towards the contacts, mildly
-at the residual strain of a film and strongly under bending, and in FA crystals it loosens the tin framework around
-missing ions. Composition sets the stakes: FA frameworks give way far more readily than MA frameworks, and in
-\CsSnI{} missing CsI, not missing SnI$_2$, is where the yellow phase starts.
+\textbf{The short answer.} Processing strain barely changes the band gap. It steers iodide towards the contacts, by about \SI{10}{\percent} at the residual strain of a film, and in FA crystals it loosens the tin framework around
+missing ions. The cation sets the stakes: under \SI{1}{\percent} tension FA frameworks carry about twice as many displaced tin atoms as MA
+frameworks.
 
 \textbf{What we did.} With UrsaMLFF, our machine-learned force field, we reproduced the measured tilts (angles within
 \ang{0.3}) and transitions of \CsSnI{}, \MASnI{} and \FASnI{}, then took idealised films through the anneal and
@@ -31,30 +30,26 @@ cooling with the substrate as a boundary condition and missing ions added, in cr
 \begin{itemize}[leftmargin=12pt, itemsep=0pt, topsep=1pt]
   \item \textbf{The band gap barely moves:} residual stress opens the gap of FA and MA films by 8 to \SI{15}{meV},
     at most about 0.1 percentage point of ideal efficiency.
-  \item \textbf{Residual strain nudges iodide towards the contacts:} migration across \CsSnI{} films rises by about
+  \item \textbf{Residual strain nudges iodide towards the contacts:} tension turns migration in \CsSnI{} towards the
+    film normal ($+115 \pm \SI{12}{\percent}$ across, no change along, from $-1$ to $+\SI{1}{\percent}$ strain), so by interpolation $+\SI{0.25}{\percent}$, within the residual range of a film, raises migration across it by about
     \SI{10}{\percent}, like operating \SI{3}{\celsius} hotter.
-  \item \textbf{Bending steers iodide strongly:} from $-1$ to $+\SI{1}{\percent}$ strain, migration across the film
-    rises by $115 \pm \SI{12}{\percent}$ and along it not at all, like running \SI{20}{\celsius} hotter.
-  \item \textbf{Tin leaves its site more easily in FA crystals:} next to a missing iodide it needs 80 to
-    \SI{90}{meV} less than in \MASnI{}, 20 to 30 times faster at room temperature.
-  \item \textbf{Under tension FA frameworks disorder twice as fast:} $1.17 \pm \SI{0.18}{\percent}$ of the tin around
-    missing ions displaced in \FASnI{} against $0.53 \pm \SI{0.12}{\percent}$ in \MASnI{} (\SI{500}{K} tests).
-  \item \textbf{Missing CsI seeds the yellow phase:} next to missing CsI the edge-sharing of yellow \CsSnI{} forms on
-    its own within a nanosecond, not in intact crystals or next to missing SnI$_2$, and \SI{1}{\percent} tension does not stop it.
+  \item \textbf{Tin sits more loosely in FA crystals:} next to a missing iodide and without strain, leaving its site costs about
+    \SI{0.6}{eV}, against about \SI{0.7}{eV} in \MASnI{} (difference 80 to \SI{90}{meV}, uncertainty about \SI{50}{meV}).
+  \item \textbf{Under tension FA frameworks disorder more:} after \SI{5}{ns} at \SI{500}{K} and \SI{1}{\percent} tension,
+    $1.17 \pm \SI{0.18}{\percent}$ of all tin atoms are displaced in \FASnI{} against $0.53 \pm \SI{0.12}{\percent}$ in \MASnI{}.
 \end{itemize}
 
 \textbf{What it means for experiment and manufacturing.}
 \begin{itemize}[leftmargin=12pt, itemsep=0pt, topsep=1pt]
   \item Substrate and anneal do not shift the band gap; shifts of tens of meV point to composition or carriers.
-  \item Ion transport to the contacts follows residual and bending strain (flexible devices); a cooler anneal or a
-    better-matched substrate or transport layer lowers it.
+  \item Residual tension raises ion transport to the contacts; a cooler anneal or a better-matched substrate or
+    transport layer lowers it.
   \item FA-rich tin films need tighter control of missing ions and residual stress than MA films.
-  \item Keep \CsSnI{} black by limiting CsI loss during processing, not by strain.
 \end{itemize}
 
-\textbf{How to test it.} Bent \CsSnI{} films should double their ratio of ion conduction across to along the film;
-FA and MA films aged under the same tension should differ around defects; CsI-deficient \CsSnI{} films should turn
-yellow sooner than SnI$_2$-deficient ones.
+\textbf{How to test it.} \CsSnI{} films held at \SI{1}{\percent} tension instead of compression should double their
+ratio of ion conduction across to along the film;
+FA and MA films aged under the same tension should differ around defects.
 
 \textbf{Where this leads.} The framework predicts residual strain, band gap, ion migration and framework stability of
 idealised films in days; with grain boundaries, interfaces and reactive atmospheres added, the goal is a virtual

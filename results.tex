@@ -21,13 +21,12 @@ Table~\ref{tab:wp-tilts} the tilt systems, tilt angles and transition temperatur
 \end{figure}
 
 The simulations form the experimental tilt systems. \CsSnI{} first tilts in-phase about one axis ($\beta$) and then adds
-antiphase tilts about the other two ($\gamma$); \FASnI{} tilts in-phase and \MASnI{} antiphase about a single axis. The
-single-tilt angles agree with the measured ones to within \ang{0.3}. Below about \SI{130}{K} \FASnI{} develops the
+antiphase tilts about the other two ($\gamma$); \FASnI{} tilts in-phase and \MASnI{} antiphase about a single axis. The single-tilt angles agree with the measured ones to within \ang{0.3}. Below about \SI{130}{K} \FASnI{} develops the
 layered tilt of its low-temperature structure, with successive layers tilted by \ang{9.7} and \ang{6.2} at \SI{109}{K}
 against \ang{11.6} and \ang{3.7} measured at \SI{100}{K}. The tilt ordering of the hybrids falls within the measured
 ranges, while both transitions of \CsSnI{} lie 34 to \SI{56}{K} below the measured ones; the processing simulations
-below therefore run each compound at the same distance from its own transition as in a device, and all temperatures
-are quoted on this device scale.
+below therefore run each compound at the same distance from its own transition as in a device, and temperatures of the film simulations (Section~\ref{sec:wp-process}) are quoted on this device scale; those of the accelerated
+tests are simulation temperatures.
 
 \begin{table}[t]
   \centering\small
@@ -121,17 +120,15 @@ variable in FA and MA tin iodide films.
 
 \subsection{Does residual strain steer iodide migration?}
 \label{sec:wp-hop}
-The second is the lifetime of the film. Without oxygen or moisture, the intrinsic routes of degradation are iodide
-migration through vacancies, the reorganisation of the framework around missing ions and, in \CsSnI{}, conversion to
-the yellow phase. We followed iodide migration in \CsSnI{} crystals with missing caesium and iodide ions, with the
-in-plane lattice held at \SI{1}{\percent} compression or \SI{1}{\percent} tension, at 400 to \SI{500}{K}, hot enough
-for many hops, in 11 independent \SI{10}{ns} simulations per strain.
+The second is the lifetime of the film. Without oxygen or moisture, the intrinsic routes of degradation are iodide migration through vacancies and the reorganisation of the framework around missing ions. We followed iodide migration in \CsSnI{} crystals with missing caesium and iodide ions, with the
+in-plane lattice held at \SI{1}{\percent} compression or \SI{1}{\percent} tension, a range wider than the 0.2 to
+\SI{0.4}{\percent} left by processing, at 400 to \SI{500}{K}, hot enough for many hops, in 11 independent simulations per strain (\SI{10}{ns}, one of \SI{6}{ns}).
 
 Strain changes the direction of migration (Figure~\ref{fig:wp-strain}a). From compression to tension, migration along
 the film normal rises by $115 \pm \SI{12}{\percent}$, whereas migration within the plane changes by
 $-6 \pm \SI{8}{\percent}$; the ratio of migration across to along the film rises from $0.59 \pm 0.17$ to
-$1.36 \pm 0.11$ (mean $\pm$ standard deviation over the 11 runs). At the residual strain of a clamped film,
-$+\SI{0.25}{\percent}$, migration across the film therefore rises by about \SI{10}{\percent}. Iodide follows the more
+$1.36 \pm 0.11$ (mean $\pm$ standard deviation over the 11 runs). Interpolated to $+\SI{0.25}{\percent}$, within the residual range of a film, migration across the film rises by about
+\SI{10}{\percent}. Iodide follows the more
 strongly bent tin--iodine--tin links: tension straightens the links within the plane and bends those along the
 normal more.
 
@@ -179,8 +176,7 @@ under \SI{1}{\percent} tension (Figure~\ref{fig:wp-strain}b). At \SI{500}{K} ten
 leave their sites in \FASnI{} from $0.60 \pm 0.23$ to $1.17 \pm \SI{0.18}{\percent}$ in the smaller and from
 $0.68 \pm 0.01$ to $1.06 \pm \SI{0.10}{\percent}$ in the larger crystals, whereas \MASnI{} stays between 0.35 and
 \SI{0.55}{\percent}; under tension FA crystals thus carry 2.2 to 2.4 times as many displaced tin atoms as MA crystals. At
-\SI{450}{K} the same contrast appears in the means, within the spread between simulations. About \SI{40}{\percent} of
-the close tin pairs that form share an edge or a face of their octahedra instead of a corner, a motif absent from the
+\SI{450}{K} the same contrast appears in the means, within the spread between simulations. In \FASnI{} at \SI{500}{K}, about \SI{40}{\percent} of the close tin pairs that form share an edge or a face of their octahedra instead of a corner, a motif absent from the
 perovskite.
 
 The reason is how loosely the tin atoms are held. The tin atoms of \FASnI{} vibrate 10 to \SI{14}{\percent} more
@@ -188,11 +184,10 @@ strongly within the plane than those of \MASnI{}, tension raises this amplitude 
 over all simulations the share of displaced tin rises with the vibration. Moving a single tin atom next to a missing
 iodide out of its octahedron costs less in \FASnI{}, 570 to \SI{620}{meV} against 660 to \SI{700}{meV}
 (Figure~\ref{fig:wp-snpath}a); as the tin atom leaves, a neighbouring iodide moves into the empty site behind it
-(Figure~\ref{fig:wp-snpath}b). Tension lowers this single-site cost in neither compound, so the stronger response of FA
+(Figure~\ref{fig:wp-snpath}b). Tension lowers this single-site cost in neither compound beyond the scatter between sites, so the stronger response of FA
 crystals is collective. Experiments support both ingredients: tin atoms sit further from their sites in \FASnI{} than in
 \MASnI{},\cite{Laurita2017ChemSci} and in FA lead iodide films tension speeds up conversion into a face-sharing yellow
-phase, which compression suppresses.\cite{Chen2020Nature} No experiment has yet compared FA and MA films under the same
-strain; the prediction is that, under the same residual tension, FA films lose framework order around defects faster.
+phase, which compression suppresses.\cite{Chen2020Nature} To our knowledge, no experiment has yet compared FA and MA films under the same strain; the prediction is that, under the same residual tension, FA films lose framework order around defects faster.
 
 \begin{figure}[t]
   \centering
@@ -203,30 +198,4 @@ strain; the prediction is that, under the same residual tension, FA films lose f
     distances marked in (a): the moving tin (orange), the empty iodide site (dashed circle), the starting site (cross)
     and the iodide that moves into the empty site (pink).}
   \label{fig:wp-snpath}
-\end{figure}
-
-\subsection{Where does the yellow phase of \CsSnI{} start?}
-\label{sec:wp-yb}
-Of the three compounds only \CsSnI{} has a non-perovskite competitor, a yellow phase built from chains of edge-sharing
-octahedra, and it is the stable phase at room temperature: black films kept in air turn yellow.\cite{Chung2012JACS,
-ref_sn_instability} Missing ions decide where the conversion begins.
-
-Next to a compact cluster of missing SnI$_2$ or missing CsI in black
-\CsSnI{}, we computed the free-energy cost of bringing the tin atoms around the cluster into close contact, the first
-step towards the edge-sharing of the yellow phase. In the intact crystal the first contact costs \SI{0.74}{eV}, next to
-missing SnI$_2$ \SI{0.34}{eV}, and next to missing CsI it is almost free. Simulations without any bias confirm this
-(Figure~\ref{fig:wp-yellow}): next to missing CsI, tin pairs sharing an edge or a face appear after
-$0.22 \pm \SI{0.05}{ns}$ at \SI{330}{K} and number $1.8 \pm 0.4$ over the second half of the \SI{10}{ns} runs, and they
-also form at \SI{1}{\percent} tension and at the operating temperature, whereas the intact crystal and the crystal
-missing SnI$_2$ show none. In relaxed crystals a missing CsI pair also favours the yellow phase, by \SI{0.11}{eV}, while a
-missing SnI$_2$ favours the black phase. Regions that have lost CsI are therefore where the yellow phase starts.
-
-\begin{figure}[t]
-  \centering
-  \includegraphics[width=\linewidth]{wp_yellow.pdf}
-  \caption{Start of the yellow phase in black \CsSnI{} at \SI{330}{K}, without bias. (a) The region around a cluster of
-    four missing CsI at 0 and \SI{10}{ns}, and the intact crystal at \SI{10}{ns}; octahedra sharing an edge or a face
-    with a neighbour in red, Cs green. (b) Number of tin pairs sharing an edge or a face against time next to missing CsI
-    (thin: single simulations; thick: mean of three), and in the intact crystal and next to missing SnI$_2$ (zero).}
-  \label{fig:wp-yellow}
 \end{figure}
